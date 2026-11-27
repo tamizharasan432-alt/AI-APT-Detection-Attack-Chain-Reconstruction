@@ -1,0 +1,29 @@
+{
+  "model_type": "RandomForestClassifier",
+  "model_version": "v1.0-demo",
+  "feature_names": [
+    "failed_auth_count",
+    "success_auth_count",
+    "failed_success_ratio",
+    "distinct_destination_hosts",
+    "distinct_source_hosts",
+    "process_start_count",
+    "distinct_processes",
+    "first_seen_process_flag",
+    "connection_count",
+    "distinct_ports",
+    "new_destination_after_auth_flag"
+  ],
+  "threshold": 0.5,
+  "training_dataset": "data/processed/windowed_features.csv + deterministic demo augmentation",
+  "sklearn_version": "1.8.0",
+  "metrics": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "roc_auc": 1.0,
+    "pr_auc": 1.0,
+    "evaluation_note": "Synthetic/sample-data demonstration only; not representative of real LANL performance."
+  }
+}
